@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Database
+atomquest.db
+atomquest.db-shm
+atomquest.db-wal
+
